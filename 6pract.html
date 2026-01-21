@@ -1,0 +1,80 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="6.css">
+</head>
+<body>
+
+<header>
+    <div class="header-wrapper">
+        <div class="cart" id="cart-btn">
+            <img src="shopping-cart.png" alt="cart">
+            <span id="cart-counter" class="hide">0</span>
+        </div>
+    </div>
+</header>
+
+<div class="cart-view-wrapper hide" id="cart-view-wrapper">
+    <div class="blur" id="cart-blur"></div>
+    <div id="cart-view">
+        <div class="cart-header">
+            <span>My Cart</span>
+            <button id="cart-view-close" class="close-btn"></button>
+        </div>
+        <div class="cart-view-list" id="cart-items"></div>
+        <div class="total-price">
+            Total: <span id="cart-total">0</span> $
+        </div>
+    </div>
+</div>
+
+<div class="items-container">
+    <aside class="filters">
+        <div class="filter-block search">
+            <label>Search</label>
+            <input type="text" id="search-input">
+        </div>
+        <div class="filter-block category">
+            <label>Category</label>
+            <select id="category-filter">
+                <option value="all">All</option>
+                <option value="accessories">Accessories</option>
+                <option value="audio">Audio</option>
+                <option value="computers">Computers</option>
+                <option value="mobile">Mobile</option>
+                <option value="smartHome">Smart Home</option>
+            </select>
+        </div>
+        <div class="filter-block price">
+            <label>Price</label>
+            <input type="number" id="price-min" placeholder="Min">
+            <span>-</span>
+            <input type="number" id="price-max" placeholder="Max">
+        </div>
+        <div class="filter-block rating">
+            <label>Rating</label>
+            <select id="rating-filter">
+                <option value="0">Any</option>
+                <option value="5">5★</option>
+                <option value="4">4★+</option>
+                <option value="3">3★+</option>
+            </select>
+        </div>
+        <div class="filter-block extra-functions">
+            <label>Extra Filters</label>
+            <div class="extra-functions-container" id="extra-options">
+                <label><input type="checkbox" value="new"> New</label>
+                <label><input type="checkbox" value="discount"> Discount</label>
+                <label><input type="checkbox" value="popular"> Popular</label>
+            </div>
+        </div>
+        <button id="apply-filters" class="apply-btn">Apply</button>
+    </aside>
+    <main class="items" id="items-list"></main>
+</div>
+
+<script src="gg.js"></script>
+</body>
+</html>
